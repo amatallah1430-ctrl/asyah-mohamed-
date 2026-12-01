@@ -1,0 +1,6 @@
+{
+  "name": "Redline Shift",
+  "description": "The Last Shift at Redline — First-person VHS psychological survival horror vertical slice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Redline Shift</string>
+    <string name="title_full">THE LAST SHIFT AT REDLINE</string>
+    <string name="subtitle_facility">SUBLEVEL 04 // TRANSIT ANNEX &amp; DIAGNOSTIC LOOP</string>
+    <string name="btn_begin_shift">BEGIN AUDIT SHIFT</string>
+    <string name="btn_resume_shift">RESUME SHIFT</string>
+    <string name="btn_abort_shift">ABORT TO BRIEFING</string>
+    <string name="btn_retry_shift">REPLAY TAPE</string>
+    <string name="hud_rec_prefix">REC</string>
+    <string name="hud_cam_id">CAM-07 // INSP. VANCE</string>
+    <string name="action_interact">INTERACT</string>
+    <string name="action_lamp">LAMP</string>
+    <string name="action_flash">FLASH</string>
+    <string name="action_breath">BLINK / HOLD</string>
+    <string name="action_clipboard">CLIPBOARD</string>
+    <string name="clipboard_title">SAFETY AUDIT CHECKLIST // SL-04</string>
+    <string name="crt_title">SECURITY TERMINAL // CRT-01</string>
+    <string name="keypad_title">CONTROL ROOM LOCK // KEYPAD</string>
+    <string name="breaker_title">SUBLEVEL POWER DISTRIBUTION</string>
+    <string name="outcome_win_title">EXTRACTION COMPLETE // 06:00 AM</string>
+    <string name="outcome_lose_title">SIGNAL LOST // TAPE CORRUPTED</string>
+</resources>
